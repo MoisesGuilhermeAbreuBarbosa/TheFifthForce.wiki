@@ -1,5 +1,7 @@
 # QAGRA — Quantum-Assisted Gravitational Research Architecture
 
+> **11 September 2026 research update:** [[Research-Dossier]] develops five hypotheses with full mathematics, controls, source records and implementation gates. [[Research-Implementation]] distinguishes delivered capabilities from planned work.
+
 **Status:** Research software prototype v0.1 — review branch, not yet a scientific result.
 
 QAGRA is the computational research layer of **The Fifth Force**. Its purpose is to accelerate the formulation, simulation, discrimination, and falsification of candidate gravitational and anomalous-force hypotheses using classical physics, AI, and quantum-computing methods.

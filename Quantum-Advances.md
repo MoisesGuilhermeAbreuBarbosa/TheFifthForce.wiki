@@ -1,5 +1,7 @@
 # Quantum Advances
 
+> **11 September 2026 research update:** [[Research-Dossier]] develops five hypotheses with full mathematics, controls, source records and implementation gates. [[Research-Implementation]] distinguishes delivered capabilities from planned work.
+
 **Research hub for quantum computing, quantum sensing, quantum gravity, and AI-assisted gravitational discovery**
 
 This page is the public entry point for the **Quantum Advances** research track of **The Fifth Force**.
@@ -268,7 +270,8 @@ This is a **conditional quantum prediction**, not a claim of a continuously oper
 The complete initial state may be written as
 
 \[
-\rho_0=ho_S\otimes\rho_P\otimes\rho_E.
+\rho_0=
+ho_S\otimes\rho_P\otimes\rho_E.
 \]
 
 Evolution is
